@@ -1,0 +1,24 @@
+{
+  "description": "Lieutenant Link plugins for Claude Code, one per Lieutenant cell",
+  "name": "lieutenant-link",
+  "owner": {
+    "name": "Lieutenant"
+  },
+  "plugins": [
+    {
+      "description": "Lieutenant Link for the cell at api.paxden.lieutenants.io",
+      "name": "lieutenant-link-paxden",
+      "source": "./plugins/lieutenant-link-paxden/claude-code"
+    },
+    {
+      "description": "Lieutenant Link for the cell at api.raptor.lieutenants.io",
+      "name": "lieutenant-link-raptor",
+      "source": "./plugins/lieutenant-link-raptor/claude-code"
+    },
+    {
+      "description": "Lieutenant Link for the cell at api.lakeshore-demo.lieutenants.io",
+      "name": "lieutenant-link-lakeshore-demo",
+      "source": "./plugins/lieutenant-link-lakeshore-demo/claude-code"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fixture_policy": "Exact listed versions have passing local synthetic fixtures; doctor still probes the selected source.",
+  "host": "codex",
+  "tested_versions": [
+    "0.157.1",
+    "0.166.0-alpha.6"
+  ]
+}

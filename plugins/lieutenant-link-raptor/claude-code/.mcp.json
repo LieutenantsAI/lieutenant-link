@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lieutenant-link": {
+      "type": "http",
+      "url": "https://api.raptor.lieutenants.io/mcp"
+    }
+  }
+}

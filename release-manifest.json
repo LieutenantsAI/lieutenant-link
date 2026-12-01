@@ -1,0 +1,90 @@
+{
+  "plugins": {
+    "lieutenant-link-lakeshore-demo/claude-code": {
+      ".claude-plugin/plugin.json": "c4c37749bb4d8d439c4482adde354aa8c44160503be1a1137602f9de0409b655",
+      ".mcp.json": "7e17e6b5dfda14626b9a17c5079c8df3876d8bf59e46aab3af5a298d888f646d",
+      "README.md": "ccf8bc965bfd8faa22e299f85cba8648ede5c42e1100a9461c8185be5764f1e1",
+      "compatibility.json": "04da13d1a85ba3d4e0891abdb00ed1f429c4b6411d59d2a3e2f5b92139c7418b",
+      "fixtures/provisional-reconcile.jsonl": "0492907a733e8c1de26b6a861f0f3cb37a8839c1e497073c14000535e73681bc",
+      "fixtures/sdk-conformance-2.1.240.jsonl": "a9ede31970df575b582531945cb3a890e5bd27f767038e120f1069af72cad6c8",
+      "fixtures/session-2.1.240.jsonl": "4e99616d70cc7765b34d6e0a834238e94d25abdc51d1ad1f12bd0c3f4ff743bd",
+      "hooks/hooks.json": "c8415086e5c2585f9d40e820ba93c2329ee6367f242b285359035fc6d42e48e1",
+      "runtime/lt_work.pyz": "823ae379b2114de1df5cc177e7d685ba23c2693d598419780ffd7a5556136341",
+      "runtime/ltctl": "7c4baa4877cd689ff3115c6569b19efed5c715b648468b88b97557e255aab1f6",
+      "skills/lieutenant-link/SKILL.md": "725244d2d262ea7f60f495e02a6adda6861444400cfeb44a2503abefbb6b32a3",
+      "skills/lieutenant-link/WORKFLOW.md": "6bec4e848dafb0f434823caec6f7ab3ceedbced0f4b2c37b9b8db69786c909f8"
+    },
+    "lieutenant-link-lakeshore-demo/codex": {
+      ".codex-plugin/plugin.json": "98c25715928a92aa826d9e990733f75a1b68265587a85ba3085c9116bf4cac5c",
+      ".mcp.json": "7e17e6b5dfda14626b9a17c5079c8df3876d8bf59e46aab3af5a298d888f646d",
+      "README.md": "d0efc27adccb6e5d402c930276a996f5430393f9101a20760b9b1f2ad16f1035",
+      "compatibility.json": "53f33f64d0d312140d03dd3d2ff8dfd71476cafbc400633df4cc81210b194da7",
+      "fixtures/protocol-0.157.1.schema.json": "2719fccd25a97a7ce355497ca5e9123a63f6dce7f9f83724a5b73fd927811f59",
+      "fixtures/protocol-0.166.0-alpha.6.schema.json": "e025e54fb11354eb82767ea040b40efa17b34dfc706c9433a6115b5f4771c465",
+      "fixtures/provisional-reconcile.json": "2bcd1d3042451ea36363a909e9d97d042375e6b0939b73c475a2d85785d1f9b9",
+      "hooks/hooks.json": "931df3f665fa1afdae6529970dd56f38bd4352b5bd61c7c9296b6cdadf7893d5",
+      "runtime/lt_work.pyz": "823ae379b2114de1df5cc177e7d685ba23c2693d598419780ffd7a5556136341",
+      "runtime/ltctl": "7c4baa4877cd689ff3115c6569b19efed5c715b648468b88b97557e255aab1f6",
+      "skills/lieutenant-link/SKILL.md": "725244d2d262ea7f60f495e02a6adda6861444400cfeb44a2503abefbb6b32a3",
+      "skills/lieutenant-link/WORKFLOW.md": "6bec4e848dafb0f434823caec6f7ab3ceedbced0f4b2c37b9b8db69786c909f8"
+    },
+    "lieutenant-link-paxden/claude-code": {
+      ".claude-plugin/plugin.json": "c1add6af755b4f5eb1b2948ed8444f46e932cd55a9dbeb746fc463718ca1099a",
+      ".mcp.json": "92a5bad5ecd978968f6d859b0245e9151353a0bf9d97130dd7b541f7256ffd76",
+      "README.md": "755a309cfdafbb34794af98023a40b374610379842a36041224e8e489a36cd65",
+      "compatibility.json": "04da13d1a85ba3d4e0891abdb00ed1f429c4b6411d59d2a3e2f5b92139c7418b",
+      "fixtures/provisional-reconcile.jsonl": "0492907a733e8c1de26b6a861f0f3cb37a8839c1e497073c14000535e73681bc",
+      "fixtures/sdk-conformance-2.1.240.jsonl": "a9ede31970df575b582531945cb3a890e5bd27f767038e120f1069af72cad6c8",
+      "fixtures/session-2.1.240.jsonl": "4e99616d70cc7765b34d6e0a834238e94d25abdc51d1ad1f12bd0c3f4ff743bd",
+      "hooks/hooks.json": "c8415086e5c2585f9d40e820ba93c2329ee6367f242b285359035fc6d42e48e1",
+      "runtime/lt_work.pyz": "823ae379b2114de1df5cc177e7d685ba23c2693d598419780ffd7a5556136341",
+      "runtime/ltctl": "7c4baa4877cd689ff3115c6569b19efed5c715b648468b88b97557e255aab1f6",
+      "skills/lieutenant-link/SKILL.md": "725244d2d262ea7f60f495e02a6adda6861444400cfeb44a2503abefbb6b32a3",
+      "skills/lieutenant-link/WORKFLOW.md": "6bec4e848dafb0f434823caec6f7ab3ceedbced0f4b2c37b9b8db69786c909f8"
+    },
+    "lieutenant-link-paxden/codex": {
+      ".codex-plugin/plugin.json": "8c9934366a144d80f83eac5783770d875f17e1883b6acffaa4a6a43f01b8b5dc",
+      ".mcp.json": "92a5bad5ecd978968f6d859b0245e9151353a0bf9d97130dd7b541f7256ffd76",
+      "README.md": "879d0ff4f01db65d5b8e4fdb72170faabfeee861e9c1d8420a9569e282c1c9db",
+      "compatibility.json": "53f33f64d0d312140d03dd3d2ff8dfd71476cafbc400633df4cc81210b194da7",
+      "fixtures/protocol-0.157.1.schema.json": "2719fccd25a97a7ce355497ca5e9123a63f6dce7f9f83724a5b73fd927811f59",
+      "fixtures/protocol-0.166.0-alpha.6.schema.json": "e025e54fb11354eb82767ea040b40efa17b34dfc706c9433a6115b5f4771c465",
+      "fixtures/provisional-reconcile.json": "2bcd1d3042451ea36363a909e9d97d042375e6b0939b73c475a2d85785d1f9b9",
+      "hooks/hooks.json": "931df3f665fa1afdae6529970dd56f38bd4352b5bd61c7c9296b6cdadf7893d5",
+      "runtime/lt_work.pyz": "823ae379b2114de1df5cc177e7d685ba23c2693d598419780ffd7a5556136341",
+      "runtime/ltctl": "7c4baa4877cd689ff3115c6569b19efed5c715b648468b88b97557e255aab1f6",
+      "skills/lieutenant-link/SKILL.md": "725244d2d262ea7f60f495e02a6adda6861444400cfeb44a2503abefbb6b32a3",
+      "skills/lieutenant-link/WORKFLOW.md": "6bec4e848dafb0f434823caec6f7ab3ceedbced0f4b2c37b9b8db69786c909f8"
+    },
+    "lieutenant-link-raptor/claude-code": {
+      ".claude-plugin/plugin.json": "a963b556a013b4c6d86428e18a4a6d29a46997ad136aafd6162bd4f3a8df7949",
+      ".mcp.json": "1054dc2cf37773d89e35ee84488e6a16ccfe1bbffb41e47a8d17e69df03f585a",
+      "README.md": "6e834c17cb7517a84604f4c979d3d13cd1000aa3de1fbdac8274952ecfdc83d1",
+      "compatibility.json": "04da13d1a85ba3d4e0891abdb00ed1f429c4b6411d59d2a3e2f5b92139c7418b",
+      "fixtures/provisional-reconcile.jsonl": "0492907a733e8c1de26b6a861f0f3cb37a8839c1e497073c14000535e73681bc",
+      "fixtures/sdk-conformance-2.1.240.jsonl": "a9ede31970df575b582531945cb3a890e5bd27f767038e120f1069af72cad6c8",
+      "fixtures/session-2.1.240.jsonl": "4e99616d70cc7765b34d6e0a834238e94d25abdc51d1ad1f12bd0c3f4ff743bd",
+      "hooks/hooks.json": "c8415086e5c2585f9d40e820ba93c2329ee6367f242b285359035fc6d42e48e1",
+      "runtime/lt_work.pyz": "823ae379b2114de1df5cc177e7d685ba23c2693d598419780ffd7a5556136341",
+      "runtime/ltctl": "7c4baa4877cd689ff3115c6569b19efed5c715b648468b88b97557e255aab1f6",
+      "skills/lieutenant-link/SKILL.md": "725244d2d262ea7f60f495e02a6adda6861444400cfeb44a2503abefbb6b32a3",
+      "skills/lieutenant-link/WORKFLOW.md": "6bec4e848dafb0f434823caec6f7ab3ceedbced0f4b2c37b9b8db69786c909f8"
+    },
+    "lieutenant-link-raptor/codex": {
+      ".codex-plugin/plugin.json": "388d377908c4bc0b7b3e3c5960a286d1754cb06f1308cdf69ba72d99d7d5d96e",
+      ".mcp.json": "1054dc2cf37773d89e35ee84488e6a16ccfe1bbffb41e47a8d17e69df03f585a",
+      "README.md": "d5a905b41e45f8fbce276b1ca82f3be7100e466ce756fb2bbec8b9f7146fc09e",
+      "compatibility.json": "53f33f64d0d312140d03dd3d2ff8dfd71476cafbc400633df4cc81210b194da7",
+      "fixtures/protocol-0.157.1.schema.json": "2719fccd25a97a7ce355497ca5e9123a63f6dce7f9f83724a5b73fd927811f59",
+      "fixtures/protocol-0.166.0-alpha.6.schema.json": "e025e54fb11354eb82767ea040b40efa17b34dfc706c9433a6115b5f4771c465",
+      "fixtures/provisional-reconcile.json": "2bcd1d3042451ea36363a909e9d97d042375e6b0939b73c475a2d85785d1f9b9",
+      "hooks/hooks.json": "931df3f665fa1afdae6529970dd56f38bd4352b5bd61c7c9296b6cdadf7893d5",
+      "runtime/lt_work.pyz": "823ae379b2114de1df5cc177e7d685ba23c2693d598419780ffd7a5556136341",
+      "runtime/ltctl": "7c4baa4877cd689ff3115c6569b19efed5c715b648468b88b97557e255aab1f6",
+      "skills/lieutenant-link/SKILL.md": "725244d2d262ea7f60f495e02a6adda6861444400cfeb44a2503abefbb6b32a3",
+      "skills/lieutenant-link/WORKFLOW.md": "6bec4e848dafb0f434823caec6f7ab3ceedbced0f4b2c37b9b8db69786c909f8"
+    }
+  },
+  "source_tree_hash": "828f2f46a649f7a9a5ba410796e7de38e9912db71846f0616c9dcdcd01055481",
+  "version": "0.1.0"
+}

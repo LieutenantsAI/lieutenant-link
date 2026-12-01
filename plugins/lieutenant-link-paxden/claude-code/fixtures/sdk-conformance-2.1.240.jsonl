@@ -1,0 +1,2 @@
+{"type":"user","uuid":"123e4567-e89b-42d3-a456-426614174001","parentUuid":null,"sessionId":"123e4567-e89b-42d3-a456-426614174000","timestamp":"2026-11-05T10:00:00Z","isSidechain":false,"message":{"role":"user","content":"Synthetic question"}}
+{"type":"assistant","uuid":"123e4567-e89b-42d3-a456-426614174002","parentUuid":"123e4567-e89b-42d3-a456-426614174001","sessionId":"123e4567-e89b-42d3-a456-426614174000","timestamp":"2026-11-05T10:00:01Z","isSidechain":false,"message":{"id":"msg-synthetic","role":"assistant","content":[{"type":"text","text":"Synthetic answer"}]}}

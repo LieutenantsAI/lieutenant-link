@@ -1,0 +1,10 @@
+{
+  "author": {
+    "name": "Lieutenant"
+  },
+  "description": "Shared work context",
+  "mcpServers": "./.mcp.json",
+  "name": "lieutenant-link-lakeshore-demo",
+  "skills": "./skills/",
+  "version": "0.1.0"
+}

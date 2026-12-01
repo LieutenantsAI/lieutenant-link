@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lieutenant-link": {
+      "type": "http",
+      "url": "https://api.lakeshore-demo.lieutenants.io/mcp"
+    }
+  }
+}

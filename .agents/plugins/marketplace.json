@@ -1,0 +1,41 @@
+{
+  "name": "lieutenant-link",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "lieutenant-link-paxden",
+      "policy": {
+        "authentication": "ON_USE",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/lieutenant-link-paxden/codex",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "lieutenant-link-raptor",
+      "policy": {
+        "authentication": "ON_USE",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/lieutenant-link-raptor/codex",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "lieutenant-link-lakeshore-demo",
+      "policy": {
+        "authentication": "ON_USE",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/lieutenant-link-lakeshore-demo/codex",
+        "source": "local"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+for candidate in python3.13 python3.12 python3.11 /opt/homebrew/bin/python3.13 /opt/homebrew/bin/python3.12 /opt/homebrew/bin/python3.11 /usr/local/bin/python3.13 /usr/local/bin/python3.12 /usr/local/bin/python3.11; do
+  if command -v "$candidate" >/dev/null 2>&1 && "$candidate" -I -S -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)' >/dev/null 2>&1; then
+    exec "$candidate" -I "$(dirname "$0")/lt_work.pyz" "$@"
+  fi
+done
+printf '%s\n' '{}'
+exit 0

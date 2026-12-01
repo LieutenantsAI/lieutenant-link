@@ -1,0 +1,7 @@
+{"type":"user","uuid":"u1","timestamp":"2026-11-05T10:00:00Z","message":{"role":"user","content":"Check the model <system-reminder>hidden instruction</system-reminder>today"}}
+{"type":"assistant","uuid":"a1","parentUuid":"u1","requestId":"req1","timestamp":"2026-11-05T10:00:01Z","message":{"id":"msg1","content":[{"type":"thinking","thinking":"private"},{"type":"text","text":"First visible fragment"},{"type":"tool_use","id":"tool1","name":"Read","input":{}}]}}
+{"type":"assistant","uuid":"a2","parentUuid":"u1","requestId":"req1","timestamp":"2026-11-05T10:00:02Z","message":{"id":"msg1","content":[{"type":"text","text":"Second visible fragment"}]}}
+{"type":"user","uuid":"tool-result","parentUuid":"a2","timestamp":"2026-11-05T10:00:03Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"tool1","content":"secret output"}]}}
+{"type":"assistant","uuid":"side","isSidechain":true,"timestamp":"2026-11-05T10:00:04Z","message":{"content":[{"type":"text","text":"side result"}]}}
+{"type":"user","uuid":"meta","isMeta":true,"timestamp":"2026-11-05T10:00:05Z","message":{"content":"host metadata"}}
+{"type":"user","uuid":"compact","isCompactSummary":true,"timestamp":"2026-11-05T10:00:06Z","message":{"content":"private compact summary"}}
