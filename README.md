@@ -2,7 +2,7 @@
 
 Lieutenant Link shares the work context you choose between the Lieutenant app and your Claude Code or Codex sessions. Pick the plugin for your cell. Installing it alone publishes no conversations.
 
-Version: 0.1.0
+Version: 0.1.1
 
 | Plugin | API host |
 | --- | --- |
@@ -12,7 +12,7 @@ Version: 0.1.0
 
 ## Claude Code
 
-Install once, replacing `<cell>` with your cell's slug from the table (Claude Code 2.1.275 or later):
+Install once, replacing `lieutenant-link-<cell>` with your cell's plugin name from the table (Claude Code 2.1.275 or later):
 
 ```sh
 claude plugin install lieutenant-link-<cell> --marketplace LieutenantsAI/lieutenant-link
