@@ -2,7 +2,7 @@
 
 Lieutenant Link shares the work context you choose between the Lieutenant app and your Claude Code or Codex sessions. Pick the plugin for your cell. Installing it alone publishes no conversations.
 
-Version: 0.1.1
+Version: 0.1.2
 
 | Plugin | API host |
 | --- | --- |
