@@ -2,7 +2,7 @@
 
 Lieutenant Link shares the work context you choose between the Lieutenant app and your Claude Code or Codex sessions. Pick the plugin for your cell. Installing it alone publishes no conversations.
 
-Version: 0.1.2
+Version: 0.1.3
 
 | Plugin | API host |
 | --- | --- |
@@ -49,3 +49,5 @@ codex plugin add lieutenant-link-<cell>@lieutenant-link
 ```
 
 Requires Python 3.11 or newer on PATH. After installing, start a new session and ask the assistant to connect Lieutenant Link; the plugin's skill runs the sign-in, which opens your cell's approval page in the browser. In Codex, review and trust the plugin's command hooks when asked. The hooks run the bundled `ltctl`, which reads only the conversations you enroll; installing alone publishes nothing.
+
+Link access lasts until you revoke it on the Connections page. Files and folders upload through `lt_upload_link`, including from a plain MCP connection.

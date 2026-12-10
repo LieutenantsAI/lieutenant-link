@@ -14,6 +14,7 @@ After a meaningful completed work unit, publish a concise structured checkpoint 
 ## Contexts and sharing
 
 Attach files of any type up to 100 MiB with `ltctl files --context ID --add PATH`. Do not paste file contents as text updates. List with `ltctl files --context ID`; the list shows the newest 50 files and `files_omitted` counts the rest. Fetch with `ltctl files --context ID --get VERSION_ID`.
+To put a file or folder into a context from any connection, call `lt_upload_link` and run the command it returns.
 
 Use `lt_create_context` to create a context, `lt_share_context` or `lt_unshare_context` to change access, and `lt_context_members` to see who has it. On a Mac, use `ltctl contexts --create NAME`, `ltctl share --context ID --email ADDRESS --role reader|contributor|maintainer`, `ltctl share --context ID --email ADDRESS --remove`, and `ltctl members --context ID`. Sharing is by seat email in the same cell. A reader reads, a contributor also publishes, and a maintainer also shares; maintainers and owner/admin seats can share. Members can see enrolled conversations and briefs shared with members. Sharing makes the context appear in the other person's connected apps on their next call; someone not connected yet ticks it when they connect. Removing them takes it back out.
 
