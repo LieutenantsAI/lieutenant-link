@@ -7,7 +7,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "PostToolUse"
+              "PostToolUse",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"
@@ -22,7 +24,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "PreCompact"
+              "PreCompact",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"
@@ -37,7 +41,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "SessionEnd"
+              "SessionEnd",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"
@@ -52,7 +58,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "SessionStart"
+              "SessionStart",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"
@@ -67,7 +75,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "Stop"
+              "Stop",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"
@@ -82,7 +92,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "SubagentStop"
+              "SubagentStop",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"
@@ -97,7 +109,9 @@
             "args": [
               "host-hook",
               "claude-code",
-              "UserPromptSubmit"
+              "UserPromptSubmit",
+              "--cell",
+              "https://api.raptor.lieutenants.io"
             ],
             "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
             "type": "command"

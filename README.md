@@ -2,7 +2,7 @@
 
 Lieutenant Link shares the work context you choose between the Lieutenant app and your Claude Code or Codex sessions. Pick the plugin for your cell. Installing it alone publishes no conversations.
 
-Version: 0.1.3
+Version: 0.1.4
 
 | Plugin | API host |
 | --- | --- |
@@ -31,6 +31,8 @@ Update:
 claude plugin marketplace update lieutenant-link
 claude plugin update lieutenant-link-<cell>@lieutenant-link
 ```
+
+In `/plugin`, select the Lieutenant Link marketplace and turn on auto-update. Third-party marketplaces do not update automatically. One `ltctl connect` sign-in covers the helper and Claude Code MCP tools.
 
 ## Codex
 

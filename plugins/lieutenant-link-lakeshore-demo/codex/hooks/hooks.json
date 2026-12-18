@@ -4,7 +4,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex PostToolUse",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex PostToolUse --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]
@@ -14,7 +14,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex PreCompact",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex PreCompact --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]
@@ -24,7 +24,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex SessionEnd",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex SessionEnd --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]
@@ -34,7 +34,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex SessionStart",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex SessionStart --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]
@@ -44,7 +44,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex Stop",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex Stop --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]
@@ -54,7 +54,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex SubagentStop",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex SubagentStop --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]
@@ -64,7 +64,7 @@
       {
         "hooks": [
           {
-            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex UserPromptSubmit",
+            "command": "\"$PLUGIN_ROOT/runtime/ltctl\" host-hook codex UserPromptSubmit --cell https://api.lakeshore-demo.lieutenants.io",
             "type": "command"
           }
         ]

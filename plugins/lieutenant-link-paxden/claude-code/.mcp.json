@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "lieutenant-link": {
+      "headersHelper": "\"${CLAUDE_PLUGIN_ROOT}/runtime/ltctl\" mcp-headers --cell https://api.paxden.lieutenants.io",
       "type": "http",
       "url": "https://api.paxden.lieutenants.io/mcp"
     }
