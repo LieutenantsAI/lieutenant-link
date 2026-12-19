@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lieutenant-link": {
+      "args": [
+        "mcp"
+      ],
+      "command": "./runtime/ltctl",
+      "cwd": "."
+    }
+  }
+}

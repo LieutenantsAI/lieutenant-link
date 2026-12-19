@@ -1,10 +1,15 @@
 {
-  "description": "Lieutenant Link plugins for Claude Code, one per Lieutenant cell",
+  "description": "Lieutenant Link plugins for Claude Code",
   "name": "lieutenant-link",
   "owner": {
     "name": "Lieutenant"
   },
   "plugins": [
+    {
+      "description": "Lieutenant Link for your connected cells",
+      "name": "lieutenant-link",
+      "source": "./plugins/lieutenant-link/claude-code"
+    },
     {
       "description": "Lieutenant Link for the cell at api.paxden.lieutenants.io",
       "name": "lieutenant-link-paxden",

@@ -3,6 +3,18 @@
   "plugins": [
     {
       "category": "Productivity",
+      "name": "lieutenant-link",
+      "policy": {
+        "authentication": "ON_USE",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/lieutenant-link/codex",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
       "name": "lieutenant-link-paxden",
       "policy": {
         "authentication": "ON_USE",

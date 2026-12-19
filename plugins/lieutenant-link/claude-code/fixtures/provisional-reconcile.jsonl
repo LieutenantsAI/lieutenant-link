@@ -1,0 +1,2 @@
+{"type":"user","uuid":"fixture-user","timestamp":"2026-11-05T10:00:00Z","message":{"role":"user","content":"question"}}
+{"type":"assistant","uuid":"fixture-answer","parentUuid":"fixture-user","timestamp":"2026-11-05T10:00:01Z","message":{"role":"assistant","content":[{"type":"thinking","thinking":"private"},{"type":"text","text":"the answer"}]}}

@@ -1,0 +1,109 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "PostToolUse"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "PreCompact"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "SessionEnd"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "SessionStart"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "Stop"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "SubagentStop"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "args": [
+              "host-hook",
+              "claude-code",
+              "UserPromptSubmit"
+            ],
+            "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl",
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  }
+}

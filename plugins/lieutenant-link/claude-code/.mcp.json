@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lieutenant-link": {
+      "args": [
+        "mcp"
+      ],
+      "command": "${CLAUDE_PLUGIN_ROOT}/runtime/ltctl"
+    }
+  }
+}
